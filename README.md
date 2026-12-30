@@ -6,7 +6,9 @@ Sketch-to-Island turns a quick sketch — a coastline, some mountains — into a
 
 ## Try it
 
-Open `index.html` in any modern browser, or serve the folder:
+**Live: https://sketch-to-island.vercel.app**
+
+Or open `index.html` in any modern browser, or serve the folder:
 
 ```bash
 npx serve .
@@ -35,4 +37,4 @@ Your drawing becomes a heightmap. Terrain is colored by height and slope (sand, 
 
 ## Status
 
-Prototype, built iteratively in phases. Deployment coming later.
+Built iteratively in phases. Deployed on Vercel from `main` — every push redeploys automatically.
